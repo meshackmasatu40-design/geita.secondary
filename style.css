@@ -1,0 +1,14 @@
+body{
+    background-color: aquamarine;
+    width: 500px;
+    path-length: 100PX;
+}
+h1{
+    color: blueviolet;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: larger;
+}
+P{
+    color: tomato;
+
+}
